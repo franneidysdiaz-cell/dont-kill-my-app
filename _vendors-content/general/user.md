@@ -1,8 +1,8 @@
----
+ks---
 manufacturer:
     - general
 ---
-
+akka
 ### Android 6+
 
 Always check the following setting:
